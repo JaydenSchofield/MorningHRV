@@ -1,0 +1,124 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "083b16a4caf302c415ca3b7c37b14f29",
+    "entities": [
+      {
+        "tableName": "hrv_readings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `timestamp` INTEGER NOT NULL, `date` TEXT NOT NULL, `rmssd` REAL NOT NULL, `lnRmssd` REAL NOT NULL, `sdnn` REAL NOT NULL, `meanRR` REAL NOT NULL, `meanHR` REAL NOT NULL, `pnn50` REAL NOT NULL, `durationSeconds` INTEGER NOT NULL, `totalSamples` INTEGER NOT NULL, `validSamples` INTEGER NOT NULL, `qualityPercent` REAL NOT NULL, `readiness` TEXT NOT NULL, `savedToObsidian` INTEGER NOT NULL, `notes` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestamp",
+            "columnName": "timestamp",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "date",
+            "columnName": "date",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rmssd",
+            "columnName": "rmssd",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lnRmssd",
+            "columnName": "lnRmssd",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sdnn",
+            "columnName": "sdnn",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "meanRR",
+            "columnName": "meanRR",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "meanHR",
+            "columnName": "meanHR",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pnn50",
+            "columnName": "pnn50",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "durationSeconds",
+            "columnName": "durationSeconds",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalSamples",
+            "columnName": "totalSamples",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "validSamples",
+            "columnName": "validSamples",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "qualityPercent",
+            "columnName": "qualityPercent",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "readiness",
+            "columnName": "readiness",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "savedToObsidian",
+            "columnName": "savedToObsidian",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '083b16a4caf302c415ca3b7c37b14f29')"
+    ]
+  }
+}

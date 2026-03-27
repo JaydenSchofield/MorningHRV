@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Morning HRV</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Morning HRV</string>
+    <string name="start_measurement">Start Morning Measurement</string>
+    <string name="copy_for_trainingpeaks">Copy for TrainingPeaks</string>
+    <string name="rmssd_copied">RMSSD copied — paste into TrainingPeaks metrics</string>
+    <string name="today_rmssd">Today\'s RMSSD</string>
+    <string name="no_reading_today">No reading today</string>
+    <string name="saved_to_obsidian">✓ Saved to Obsidian</string>
+    <string name="obsidian_not_configured">⚠ Obsidian vault not configured</string>
+    <string name="vs_7day_avg">vs 7-day avg</string>
+    <string name="seven_day_cv">7-day CV</string>
+
+    <!-- Readiness -->
+    <string name="readiness_green">Train as planned</string>
+    <string name="readiness_amber">Proceed with awareness, consider reducing intensity</string>
+    <string name="readiness_red">Back off, swap for easy/rest</string>
+
+    <!-- Measurement -->
+    <string name="measurement_title">HRV Measurement</string>
+    <string name="connecting">Connecting to Polar Verity Sense…</string>
+    <string name="warming_up">Warming up sensor…</string>
+    <string name="measuring">Measuring HRV</string>
+    <string name="lie_still_instruction">Lie still, breathe normally. Measurement will begin shortly.</string>
+    <string name="signal_quality">Signal quality</string>
+    <string name="valid_samples">valid samples</string>
+    <string name="elapsed">Elapsed</string>
+    <string name="remaining">Remaining</string>
+    <string name="live_hr">Live HR</string>
+    <string name="cancel_measurement">Cancel</string>
+
+    <!-- Results -->
+    <string name="results_title">Results</string>
+    <string name="rmssd">RMSSD</string>
+    <string name="ln_rmssd">ln(RMSSD)</string>
+    <string name="sdnn">SDNN</string>
+    <string name="mean_rr">Mean RR</string>
+    <string name="mean_hr">Mean HR</string>
+    <string name="pnn50">pNN50</string>
+    <string name="copy_rmssd">Copy RMSSD</string>
+    <string name="share_results">Share</string>
+    <string name="add_notes">Add notes (optional)</string>
+    <string name="notes_placeholder">e.g., poor sleep, travel, race tomorrow</string>
+    <string name="done">Done</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="calendar_view">Calendar</string>
+    <string name="list_view">List</string>
+    <string name="trend_chart">Trend</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="csv_exported">CSV exported to Downloads</string>
+    <string name="no_readings">No HRV readings yet</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="polar_device">Polar Device</string>
+    <string name="device_id">Device ID</string>
+    <string name="scan_for_device">Scan for Device</string>
+    <string name="clear_device">Clear</string>
+    <string name="measurement_settings">Measurement</string>
+    <string name="duration">Duration</string>
+    <string name="duration_1_min">1 minute</string>
+    <string name="duration_2_min">2 minutes</string>
+    <string name="duration_3_min">3 minutes</string>
+    <string name="duration_5_min">5 minutes</string>
+    <string name="artifact_filtering">Artifact Filtering</string>
+    <string name="error_threshold">Error estimate threshold</string>
+    <string name="ppi_range">PPI range (ms)</string>
+    <string name="baseline_settings">Baseline</string>
+    <string name="baseline_period">Baseline period</string>
+    <string name="days_7">7 days</string>
+    <string name="days_14">14 days</string>
+    <string name="days_30">30 days</string>
+    <string name="readiness_thresholds">Readiness Thresholds</string>
+    <string name="amber_threshold">Days below for amber</string>
+    <string name="red_threshold">Days below for red</string>
+    <string name="sd_threshold">SD multiplier for significantly below</string>
+    <string name="reset_baseline">Reset Baseline</string>
+    <string name="obsidian_settings">Obsidian Integration</string>
+    <string name="vault_folder">Vault folder</string>
+    <string name="select_vault">Select Vault Folder</string>
+    <string name="hrv_subfolder">HRV subfolder</string>
+    <string name="file_format">File format</string>
+    <string name="individual_files">Individual files</string>
+    <string name="daily_note_append">Append to daily note</string>
+    <string name="morning_reminder">Morning Reminder</string>
+    <string name="reminder_enabled">Enabled</string>
+    <string name="reminder_time">Time</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="follow_system">Follow system</string>
+    <string name="always_dark">Always dark</string>
+    <string name="always_light">Always light</string>
+    <string name="health_connect">Health Connect</string>
+    <string name="sync_health_connect">Sync to Health Connect</string>
+
+    <!-- Errors -->
+    <string name="error_bluetooth_disabled">Bluetooth is disabled. Please enable it.</string>
+    <string name="error_connection_failed">Failed to connect to device</string>
+    <string name="error_streaming_failed">Failed to start PPI streaming</string>
+    <string name="error_permission_denied">Required permission denied</string>
+    <string name="error_device_busy">Device is busy. Make sure it\'s in sensor mode.</string>
+
+    <!-- Permissions -->
+    <string name="permission_bluetooth_title">Bluetooth Required</string>
+    <string name="permission_bluetooth_message">This app needs Bluetooth to connect to your Polar Verity Sense.</string>
+    <string name="permission_notification_title">Notifications</string>
+    <string name="permission_notification_message">Enable notifications for morning measurement reminders.</string>
+    <string name="grant_permission">Grant Permission</string>
+</resources>
