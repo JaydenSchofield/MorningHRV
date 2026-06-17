@@ -1,79 +1,41 @@
 # Morning HRV
 
-An Android app for measuring and tracking Heart Rate Variability (HRV) using Polar heart rate devices. Designed for morning readiness assessments to optimize training decisions.
+Morning Heart Rate Variability (HRV) tracking for the everyday elite athlete. Take a short
+reading each morning and get a clean **traffic-light** call — green to train, amber to stay
+aware, red to back off — based on your personal baseline and trend.
 
-**Project Date:** March 2026 (Active Development)
+This repo contains two native apps that share the same HRV science and readiness logic:
 
-## How It Works
+| Platform | Folder | Stack | Strap support |
+|----------|--------|-------|---------------|
+| **iPhone** | [`ios/`](ios/) | SwiftUI, Swift Charts, CoreBluetooth | Any BLE strap (standard Heart Rate Service) |
+| **Android** | [`android/`](android/) | Kotlin, Jetpack Compose, Room | Polar BLE SDK |
 
-1. **Connect**: Pairs with your Polar heart rate device via Bluetooth
-2. **Measure**: Takes a morning HRV reading using PPG (photoplethysmography) data
-3. **Calculate**: Computes HRV metrics including RMSSD and readiness scores
-4. **Track**: Stores historical data locally and syncs to Health Connect
-5. **Remind**: Sends daily morning notifications to take your measurement
+## Shared concepts
 
-Key features:
-- Real-time HRV measurement with Polar BLE SDK
-- Readiness score calculation based on HRV trends
-- Historical data storage with Room database
-- Export to Health Connect, CSV, Clipboard, and Obsidian
-- Scheduled morning reminders via WorkManager
-- Clean Material 3 UI with Jetpack Compose
+Both apps implement the same core:
 
-## Installation
+- **HRV metrics** — RMSSD, ln(RMSSD), SDNN, pNN50, resting HR from beat-to-beat intervals.
+- **Confidence-weighted rolling baseline** — handles missed days without false alarms
+  (Plews et al. / HRV4Training-style approach).
+- **Dual baseline + trend** — 7-day vs 30-day with smallest-worthwhile-change detection.
+- **Traffic-light readiness** — Green / Amber / Red training guidance.
 
-### Prerequisites
-- Android Studio (latest stable version)
-- Polar heart rate device (H10, Verity Sense, etc.)
-- Android device with Bluetooth support
+## Differences
 
-### Build & Run
+The **iOS** app is intentionally simpler and more universal:
 
-```bash
-# Clone the repository
-git clone https://github.com/JaydenSchofield/MorningHRV.git
+- Connects to **any** Bluetooth heart-rate strap via the standard HR service (not Polar-only).
+- **No Obsidian / agent / Health export sync** — data stays on device.
+- Focused on the essentials: measure, traffic light, trend.
 
-# Open in Android Studio
-# File -> Open -> select the MorningHRV folder
+The **Android** app additionally includes Obsidian export, Health Connect sync, CSV export,
+and scheduled morning reminders.
 
-# Build and run
-# Run -> Run 'app'
-```
+## Getting started
 
-## Tech Stack
-
-- **Language**: Kotlin
-- **UI**: Jetpack Compose with Material 3
-- **Database**: Room
-- **Background Work**: WorkManager
-- **Health Integration**: Health Connect API
-- **Heart Rate**: Polar BLE SDK
-- **Async**: Kotlin Coroutines + RxJava 3
-- **State**: DataStore for preferences
-
-## Project Structure
-
-```
-app/src/main/java/com/jayden/hrvmorning/
-├── MainActivity.kt           # Main entry point
-├── hrv/
-│   └── HRVCalculator.kt      # HRV metrics calculation
-├── polar/
-│   └── PolarManager.kt       # Polar device integration
-├── data/
-│   └── ...                   # Room database entities
-├── export/
-│   └── ...                   # Export implementations
-└── ui/
-    └── ...                   # Compose UI screens
-```
-
-## Permissions Required
-
-- `BLUETOOTH_SCAN` / `BLUETOOTH_CONNECT` - Polar device communication
-- `POST_NOTIFICATIONS` - Morning reminders
-- `SCHEDULE_EXACT_ALARM` - Precise reminder timing
-- Health Connect permissions for data sync
+- iPhone: see [`ios/README.md`](ios/README.md) — open `ios/MorningHRV.xcodeproj` in Xcode 16+.
+- Android: see [`android/README.md`](android/README.md) — open the `android/` folder in Android Studio.
 
 ## License
 

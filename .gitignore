@@ -1,29 +1,11 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+# macOS
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
 
-# App specific
-/app/build
-/app/release
-*.apk
-*.aab
+# Xcode / iOS
+ios/**/xcuserdata/
+ios/**/*.xcuserstate
+ios/build/
+ios/DerivedData/
+*.xcuserstate
 
-# Kotlin
-*.kotlin_module
-
-# Secrets
-*.keystore
-*.jks
-google-services.json
+# Android build artifacts are ignored via android/.gitignore
